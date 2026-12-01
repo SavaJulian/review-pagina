@@ -2,12 +2,10 @@
 
 Page de demande d’avis pour les clients de France Eco Concept.
 
-- [Site sur GitHub Pages](https://savajulian.github.io/review-pagina/)
 - [Site France Eco Concept](https://avis.fecchantier.com/)
+- [Statistiques Vercel](https://vercel.com/fec2/fec-avis/analytics)
 
-Les fichiers publics proviennent de la version 11 de ChatGPT Sites (commit
-`0f0cda4d4399388d708437e481bcf94112189a79`). GitHub Pages publie la racine
-de la branche `main`.
+Le projet `fec-avis` sur Vercel déploie la branche `main` de ce dépôt.
 
 `index.html` contient la page principale. `config.js` contient les liens
 Google pour Ors, Lille et Rennes. On peut présélectionner une agence avec
